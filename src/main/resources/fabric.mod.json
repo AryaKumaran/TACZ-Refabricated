@@ -17,48 +17,29 @@
     ],
     "main": [
       "cn.sh1rocu.tacz.TaCZFabric"
-    ],
-    "cardinal-components-entity": [
-      "com.tacz.guns.init.CapabilityRegistry"
-    ],
-    "modmenu": [
-      "cn.sh1rocu.tacz.compat.modmenu.ModMenuApiImpl"
-    ],
-    "jei_mod_plugin": [
-      "com.tacz.guns.compat.jei.GunModPlugin"
-    ],
-    "rei_client": [
-      "cn.sh1rocu.tacz.compat.rei.REIClientPlugin"
-    ],
-    "rei_common": [
-      "cn.sh1rocu.tacz.compat.rei.REIPlugin"
     ]
   },
   "custom": {
     "loom:injected_interfaces": {
-      "net/minecraft/class_276": [
+      "net/minecraft/client/renderer/RenderTarget": [
         "cn/sh1rocu/tacz/api/mixin/RenderTargetStencil"
       ],
-      "net/minecraft/class_1309": [
+      "net/minecraft/world/entity/LivingEntity": [
         "cn/sh1rocu/tacz/api/mixin/ItemHandlerCapability"
       ]
-    },
-    "cardinal-components": [
-      "tacz:synced_entity_data"
-    ]
+    }
   },
   "mixins": [
     "tacz.mixins.json",
-    "tacz.fabric.mixins.json",
-    "tacz.compat.acceleratedrendering.mixins.json"
+    "tacz.fabric.mixins.json"
   ],
   "accessWidener": "tacz.accesswidener",
   "depends": {
     "fabricloader": ">=${loader_version}",
-    "fabric": "*",
+    "fabric-api": "*",
     "minecraft": [
-      "1.21.1"
+      "~26.1"
     ],
-    "forgeconfigapiport": "*"
+    "java": ">=25"
   }
 }
